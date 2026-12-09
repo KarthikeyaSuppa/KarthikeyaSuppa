@@ -20,14 +20,15 @@ I build full-stack software systems, observability pipelines, and applied AI app
 
 ---
 
-## Featured Engineering Work (Pinned)
+## Featured Engineering Work
 
 | Project | Focus | Core Stack |
 |---|---|---|
-| [**Quillnight (`viewquill`)**](https://github.com/KarthikeyaSuppa/viewquill) | Local-first AI writing & storyboarding studio designed for dyslexic writers, featuring diff-based AI editing, encrypted `.quillproj` bundles, and cross-device Notes sync | React 19, TypeScript, FastAPI, SQLAlchemy/Alembic (29 tables), FTS5/`sqlite-vec`, LiteLLM SSE, AES-256-GCM |
-| [**Fini (`fini`)**](https://github.com/KarthikeyaSuppa/fini) | Privacy-first personal finance Android app for India with on-device GGUF LLM inference, automated bank/UPI SMS parsing, and local agentic tools | Kotlin, Jetpack Compose, Hilt, Room + SQLCipher, C++17 JNI (`llama.cpp`), Glance |
-| [**LWMS (`lwms`)**](https://github.com/KarthikeyaSuppa/lwms) | Enterprise Logistics Warehouse Management System (`SwiftStore`) covering inventory, locations, equipment maintenance, shipments, and operational analytics | Java 21, Spring Boot 3.5.5, Spring Security (6-role RBAC), JPA/MySQL, Thymeleaf |
-| [**VIBE (`VIBE`)**](https://github.com/KarthikeyaSuppa/VIBE) | Interactive RAG story builder combining ColBERT-XM semantic retrieval, character relationship graphs, LLM generation, and feedback weighting *(CRC Press book chapter foundation)* | Python, FastAPI, React 18, ColBERT-XM, Pinecone, MongoDB, NetworkX, Groq |
+| [**Quillnight (`viewquill`)**](https://github.com/KarthikeyaSuppa/viewquill) *(Pinned)* | Local-first AI writing & storyboarding studio designed for dyslexic writers, featuring diff-based AI editing, encrypted `.quillproj` bundles, and cross-device Notes sync | React 19, TypeScript, FastAPI, SQLAlchemy/Alembic (29 tables), FTS5/`sqlite-vec`, LiteLLM SSE, AES-256-GCM |
+| [**Fini (`fini`)**](https://github.com/KarthikeyaSuppa/fini) *(Pinned)* | Privacy-first personal finance Android app for India with on-device GGUF LLM inference, automated bank/UPI SMS parsing, and local agentic tools | Kotlin, Jetpack Compose, Hilt, Room + SQLCipher, C++17 JNI (`llama.cpp`), Glance |
+| [**Gringotts (`Gringotts`)**](https://github.com/KarthikeyaSuppa/Gringotts) *(Pinned)* | Full-stack digital banking web app supporting JWT auth, multi-account (`SAVINGS`/`CREDIT`) and card lifecycles, transactional fund transfers, beneficiary limits, and CSV exports *(28 REST checks verified)* | Java 21, Spring Boot 4.0.0, Spring Security, HS256 JWT, JPA/MySQL, React 19, Vite |
+| [**LWMS (`lwms`)**](https://github.com/KarthikeyaSuppa/lwms) *(Pinned)* | Enterprise Logistics Warehouse Management System (`SwiftStore`) covering inventory, locations, equipment maintenance, shipments, and operational analytics | Java 21, Spring Boot 3.5.5, Spring Security (6-role RBAC), JPA/MySQL, Thymeleaf |
+| [**VIBE (`VIBE`)**](https://github.com/KarthikeyaSuppa/VIBE) *(Pinned)* | Interactive RAG story builder combining ColBERT-XM semantic retrieval, character relationship graphs, LLM generation, and feedback weighting *(CRC Press book chapter foundation)* | Python, FastAPI, React 18, ColBERT-XM, Pinecone, MongoDB, NetworkX, Groq |
 | [**Math_agent**](https://github.com/KarthikeyaSuppa/Math_agent) | Hybrid RAG assistant that routes math queries between a local Pinecone PDF knowledge base and domain-restricted Tavily web search with guardrails | Python, Streamlit, Pinecone, HuggingFace (`all-MiniLM-L6-v2`), Tavily, Groq |
 | [**ATLAS**](https://github.com/KarthikeyaSuppa/ATLAS) | Applied LLM resume screening and candidate evaluation workspace with weighted scoring and downloadable HTML reports | Python, Streamlit, Groq (`llama-3.3-70b-versatile`), PyPDF2, FastText |
 
