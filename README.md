@@ -24,6 +24,7 @@ I build full-stack software systems, observability pipelines, and applied AI app
 
 | Project | Focus | Core Stack |
 |---|---|---|
+| [**MilkyShell (`MilkyShell`)**](https://github.com/KarthikeyaSuppa/MilkyShell) | Windows 11 translucent desktop shell overlay and hybrid local-first AI assistant with SQLite WAL/FTS5 persistence, 3-tier execution guardrails, and WASAPI voice wake | Tauri v2, Rust (Win32/WinRT), React 19, TypeScript, SQLite, Ollama / Groq |
 | [**Quillnight (`viewquill`)**](https://github.com/KarthikeyaSuppa/viewquill) *(Pinned)* | Local-first AI writing & storyboarding studio designed for dyslexic writers, featuring diff-based AI editing, encrypted `.quillproj` bundles, and cross-device Notes sync | React 19, TypeScript, FastAPI, SQLAlchemy/Alembic (29 tables), FTS5/`sqlite-vec`, LiteLLM SSE, AES-256-GCM |
 | [**Fini (`fini`)**](https://github.com/KarthikeyaSuppa/fini) *(Pinned)* | Privacy-first personal finance Android app for India with on-device GGUF LLM inference, automated bank/UPI SMS parsing, and local agentic tools | Kotlin, Jetpack Compose, Hilt, Room + SQLCipher, C++17 JNI (`llama.cpp`), Glance |
 | [**Gringotts (`Gringotts`)**](https://github.com/KarthikeyaSuppa/Gringotts) *(Pinned)* | Full-stack digital banking web app supporting JWT auth, multi-account (`SAVINGS`/`CREDIT`) and card lifecycles, transactional fund transfers, beneficiary limits, and CSV exports *(28 REST checks verified)* | Java 21, Spring Boot 4.0.0, Spring Security, HS256 JWT, JPA/MySQL, React 19, Vite |
@@ -36,7 +37,7 @@ I build full-stack software systems, observability pipelines, and applied AI app
 
 ## Publication, Honors & Writing
 
-- **Published Book Chapter (First Author, 2025):** *Dynamic narrative generation: Integrating retrieval-augmented generation with large language models for enhanced storytelling systems* — *Multi-Disciplinary Research and Sustainable Development* (1st ed.), **CRC Press (Taylor & Francis)**, 2025 (presented March 2025).
+- **Published Book Chapter (First Author, 2025):** [*Dynamic narrative generation: Integrating retrieval-augmented generation with large language models for enhanced storytelling systems*](https://www.taylorfrancis.com/chapters/edit/10.1201/9781003675242-31/dynamic-narrative-generation-integrating-retrieval-augmented-generation-large-language-models-enhanced-storytelling-systems-suppa-karthikeya-byathala-teja-gudiboina-karthik-bharath-nandan-vadla-haindavi-ponguvala-gebreyes-gebeyehu-geleta) — *Multi-Disciplinary Research and Sustainable Development* (1st ed.), **CRC Press (Taylor & Francis)**, 2025 (presented March 2025).
 - **Honors & Awards:** **Google Gen AI Academy** (Hack2Skill x Google, 2025 — **#1 in June** and **#10 in July** among ~1.5 lakh participants); **Microsoft Asia AI Odyssey Challenge** (2024).
 - **Medium Series (Apr–May 2025):** 5 technical articles accompanying `VIBE` on MongoDB narrative design, ColBERT vs. BERT semantic search, RAG storytelling, and prompt engineering.
 - **Education:** B.Tech in Computer Science & Engineering (Data Science), KG Reddy College of Engineering and Technology (JNTUH), 2021–2025 (`CGPA 7.92`).
