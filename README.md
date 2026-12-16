@@ -7,6 +7,7 @@ I build full-stack software systems, observability pipelines, and applied AI app
 [![Portfolio](https://img.shields.io/badge/Portfolio-karthikeyasuppa.github.io-0f172a?style=flat-square&logo=githubpages&logoColor=white)](https://karthikeyasuppa.github.io)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Karthikeya%20Suppa-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/karthikeyasuppa/)
 [![GitHub](https://img.shields.io/badge/GitHub-KarthikeyaSuppa-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/KarthikeyaSuppa)
+[![Medium](https://img.shields.io/badge/Medium-%40karthikeyasuppa01-000000?style=flat-square&logo=medium&logoColor=white)](https://medium.com/@karthikeyasuppa01)
 [![Email](https://img.shields.io/badge/Email-karthikeyasuppa01%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:karthikeyasuppa01@gmail.com)
 
 ---
@@ -39,7 +40,20 @@ I build full-stack software systems, observability pipelines, and applied AI app
 
 - **Published Book Chapter (First Author, 2025):** [*Dynamic narrative generation: Integrating retrieval-augmented generation with large language models for enhanced storytelling systems*](https://www.taylorfrancis.com/chapters/edit/10.1201/9781003675242-31/dynamic-narrative-generation-integrating-retrieval-augmented-generation-large-language-models-enhanced-storytelling-systems-suppa-karthikeya-byathala-teja-gudiboina-karthik-bharath-nandan-vadla-haindavi-ponguvala-gebreyes-gebeyehu-geleta) — *Multi-Disciplinary Research and Sustainable Development* (1st ed.), **CRC Press (Taylor & Francis)**, 2025 (presented March 2025).
 - **Honors & Awards:** **Google Gen AI Academy** (Hack2Skill x Google, 2025 — **#1 in June** and **#10 in July** among ~1.5 lakh participants); **Microsoft Asia AI Odyssey Challenge** (2024).
-- **Medium Series (Apr–May 2025):** 5 technical articles accompanying `VIBE` on MongoDB narrative design, ColBERT vs. BERT semantic search, RAG storytelling, and prompt engineering.
+- **Medium Technical Writing ([`@karthikeyasuppa01`](https://medium.com/@karthikeyasuppa01), 11 Published Articles · Apr–May 2025):**
+  - *VIBE — RAG & AI Storytelling (6 Articles):*
+    [Prompt Engineering For Storytelling](https://medium.com/@karthikeyasuppa01/prompt-engineering-for-storytelling-from-chaos-to-characters-building-6550cd35ee7d) (May 24) ·
+    [Story Telling with AI Spell](https://medium.com/@karthikeyasuppa01/once-upon-an-ai-spell-how-ai-turns-words-into-worlds-c3ce4c2e4a02) (Apr 29) ·
+    [Building a Story Generator Using RAG](https://medium.com/@karthikeyasuppa01/crafting-tales-with-ai-building-a-story-generator-using-rag-6aab06ba36fc) (Apr 29) ·
+    [Vector Embeddings with ColBERT & Pinecone](https://medium.com/@karthikeyasuppa01/powering-semantic-search-generating-and-storing-vector-embeddings-with-colbert-and-pinecone-6d9c048a78d5) (Apr 28) ·
+    [BERT vs. ColBERT](https://medium.com/@karthikeyasuppa01/bert-vs-colbert-why-i-chose-colbert-for-scalable-semantic-search-a6b261b18feb) (Apr 28) ·
+    [MongoDB Narrative Foundation](https://medium.com/@karthikeyasuppa01/building-a-narrative-foundation-setting-up-mongodb-for-an-ai-story-generator-ed5337f2fe03) (Apr 28)
+  - *Google Cloud & Gen AI Academy (5 Articles):*
+    [Gemini API in Vertex AI](https://medium.com/@karthikeyasuppa01/explore-generative-ai-with-the-gemini-api-in-vertex-ai-from-basics-to-the-challenges-362d670b20fd) (May 13) ·
+    [GenAI Apps with Gemini & Streamlit](https://medium.com/@karthikeyasuppa01/develop-genai-apps-with-gemini-and-streamlit-a-fun-challenge-lab-adventure-7ad308e2db16) (May 13) ·
+    [Gemini Multimodality & Multimodal RAG](https://medium.com/@karthikeyasuppa01/inspect-rich-documents-with-gemini-multimodality-and-multimodal-rag-my-journey-b0bd43190dc9) (May 1) ·
+    [AI Apps with Gemini & Imagen](https://medium.com/@karthikeyasuppa01/build-real-world-ai-applications-with-gemini-and-imagen-gen-ai-exchange-program-e65bdb32468d) (Apr 26) ·
+    [Prompt Design in Vertex AI](https://medium.com/@karthikeyasuppa01/from-pixels-to-poetry-my-journey-earning-the-prompt-design-in-vertex-ai-skill-badge-fb2a739bc00d) (Apr 25)
 - **Education:** B.Tech in Computer Science & Engineering (Data Science), KG Reddy College of Engineering and Technology (JNTUH), 2021–2025 (`CGPA 7.92`).
 
 ---
