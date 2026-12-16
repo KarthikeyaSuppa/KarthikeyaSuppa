@@ -39,7 +39,7 @@ I build full-stack software systems, observability pipelines, and applied AI app
 ## Publication, Honors & Writing
 
 - **Published Book Chapter (First Author, 2025):** [*Dynamic narrative generation: Integrating retrieval-augmented generation with large language models for enhanced storytelling systems*](https://www.taylorfrancis.com/chapters/edit/10.1201/9781003675242-31/dynamic-narrative-generation-integrating-retrieval-augmented-generation-large-language-models-enhanced-storytelling-systems-suppa-karthikeya-byathala-teja-gudiboina-karthik-bharath-nandan-vadla-haindavi-ponguvala-gebreyes-gebeyehu-geleta) — *Multi-Disciplinary Research and Sustainable Development* (1st ed.), **CRC Press (Taylor & Francis)**, 2025 (presented March 2025).
-- **Honors & Awards:** **Google Gen AI Academy** (Hack2Skill x Google, 2025 — **#1 in June** and **#10 in July** among ~1.5 lakh participants); **Microsoft Asia AI Odyssey Challenge** (2024).
+- **Programs & Challenges:** **Google Gen AI Academy** (Hack2Skill x Google, 2025 — Gen AI Exchange Program labs & 5 published Vertex AI / Gemini articles); **Microsoft Asia AI Odyssey Challenge** (2024).
 - **Medium Technical Writing ([`@karthikeyasuppa01`](https://medium.com/@karthikeyasuppa01), 11 Published Articles · Apr–May 2025):**
   - *VIBE — RAG & AI Storytelling (6 Articles):*
     [Prompt Engineering For Storytelling](https://medium.com/@karthikeyasuppa01/prompt-engineering-for-storytelling-from-chaos-to-characters-building-6550cd35ee7d) (May 24) ·
